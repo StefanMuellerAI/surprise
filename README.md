@@ -46,6 +46,8 @@ Edit the generated file in `content/entries/`. Frontmatter fields:
 
 | method | path                       | description                                  |
 | ------ | -------------------------- | -------------------------------------------- |
+| GET    | `/llms.txt`                | Markdown index of all entries ([llmstxt.org](https://llmstxt.org)) |
+| GET    | `/e/{slug}/md`             | single entry as raw Markdown                 |
 | GET    | `/api/entries`             | list metadata, supports `?tag=` and `?kind=` |
 | GET    | `/api/entries/{slug}`      | single entry, with rendered HTML             |
 | GET    | `/api/search?q=...`        | token-AND substring search                   |

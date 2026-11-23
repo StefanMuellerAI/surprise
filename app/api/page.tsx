@@ -3,6 +3,16 @@ export const metadata = { title: "API" };
 const ROUTES: { method: string; path: string; desc: string }[] = [
   {
     method: "GET",
+    path: "/llms.txt",
+    desc: "Start here: plain-Markdown index of every entry, in one fetch.",
+  },
+  {
+    method: "GET",
+    path: "/e/{slug}/md",
+    desc: "A single entry as raw Markdown (no JSON envelope).",
+  },
+  {
+    method: "GET",
     path: "/api/entries",
     desc: "List all entries (metadata only).",
   },
